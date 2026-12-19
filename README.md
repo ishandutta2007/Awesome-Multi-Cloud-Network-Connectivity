@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity?style=flat-square&logo=github&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity?style=flat-square&logo=github&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Multi-Cloud-Network-Connectivity?style=flat-square&color=green" alt="License" /></a>
@@ -43,7 +43,7 @@ The **Multi-Cloud Network Connectivity** market is estimated at **$12–15B ARR 
 
 ## 🌟 Open-Source GitHub Projects
 
-| Stars | Project | Category | Description |
+| GitHub_Stars | Project | Category | Description |
 |-------|---------|----------|-------------|
 | [![Headscale Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social)](https://github.com/juanfont/headscale/stargazers) | **[Headscale](https://github.com/juanfont/headscale)** | WireGuard Control Plane | Open-source, self-hosted implementation of the Tailscale control server enabling private multi-cloud WireGuard mesh coordination without third-party SaaS dependencies. 🐿️🏠 |
 | [![NetBird Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social)](https://github.com/netbirdio/netbird/stargazers) | **[NetBird](https://github.com/netbirdio/netbird)** | Zero-Trust Overlay | Open-source zero-trust peer-to-peer WireGuard overlay network combining automated NAT traversal, SSO identity integration, and granular ACLs across clouds. 🐦🔐 |
@@ -68,7 +68,7 @@ The **Multi-Cloud Network Connectivity** market is estimated at **$12–15B ARR 
 | [![Batfish Stars](https://img.shields.io/github/stars/batfish/batfish?style=social)](https://github.com/batfish/batfish/stargazers) | **[Batfish](https://github.com/batfish/batfish)** | Network Validation | Pre-deployment static analysis and verification of BGP policies, firewall ACLs, and multi-cloud routing tables. 🦇🔍 |
 | [![Mesh Router Stars](https://img.shields.io/github/stars/NSL-SH/mesh-router-root?style=social)](https://github.com/NSL-SH/mesh-router-root/stargazers) | **[Mesh Router (NSL.SH)](https://github.com/NSL-SH/mesh-router-root)** | Distributed Mesh | Self-hosted distributed WireGuard and reverse-proxy routing across NAT-restricted cloud nodes. 🕸️🔀 |
 
-> **Tip**: Star counts are live via badges. Click a badge to visit the project's stargazers page. Table sorted by GitHub stars (descending) as of December 2026.
+> **Tip**: Stars_Counts are live via badges. Click a badge to visit the project's stargazers page. Table sorted by GitHub_Stars (descending) as of December 2026.
 
 ---
 
