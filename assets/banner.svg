@@ -82,7 +82,7 @@
     <circle class="particle" cx="850" cy="280" r="3" fill="#ec4899" style="--duration: 13s; --dx: 130px;" opacity="0.7" />
     <circle class="particle" cx="950" cy="280" r="2" fill="#22d3ee" style="--duration: 19s; --dx: -50px;" opacity="0.5" />
     <circle class="particle" cx="1050" cy="280" r="3" fill="#a855f7" style="--duration: 15s; --dx: 80px;" opacity="0.6" />
-    <circle class="particle" cx="1150" cy="280" r="2" fill="#f472b6" style="----duration: 14s; --dx: -100px;" opacity="0.5" />
+    <circle class="particle" cx="1150" cy="280" r="2" fill="#f472b6" style="--duration: 14s; --dx: -100px;" opacity="0.5" />
     
     <!-- Row 2 (staggered) -->
     <circle class="particle" cx="100" cy="240" r="2" fill="#06b6d4" style="--duration: 13s; --dx: -70px;" opacity="0.5" />
@@ -162,16 +162,16 @@
     </text>
     
     <!-- Decorative separator line with shimmer -->
-    <line x1="400" y1="180" x2="800" y2="180" stroke="url(#titleGradient)" stroke-width="2" opacity="0.6">
+    <line x1="400" y1="180" x2="800" y2="180" stroke="url(#titleGradient)" stroke-width="2" stroke-dasharray="400" opacity="0.6">
       <animate attributeName="stroke-dashoffset" from="400" to="0" dur="2s" repeatCount="indefinite" />
     </line>
     
     <!-- Tech tags -->
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">
       <text x="600" y="210" text-anchor="middle" fill="#64748b" letter-spacing="0.3px">
-        <tspan fill="#06b6d4">☁</tspan> Multi-Cloud &nbsp; 
-        <tspan fill="#8b5cf6">🔗</tspan> BGP/SD-WAN &nbsp; 
-        <tspan fill="#ec4899">🛡</tspan> WireGuard Mesh &nbsp; 
+        <tspan fill="#06b6d4">☁</tspan> Multi-Cloud &#160; 
+        <tspan fill="#8b5cf6">🔗</tspan> BGP/SD-WAN &#160; 
+        <tspan fill="#ec4899">🛡</tspan> WireGuard Mesh &#160; 
         <tspan fill="#22d3ee">☸</tspan> K8s Multi-Cluster
       </text>
     </g>
